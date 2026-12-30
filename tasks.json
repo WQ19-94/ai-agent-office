@@ -1,0 +1,14 @@
+[
+  {
+    "id": "office-001",
+    "role": "程序员",
+    "title": "共享任务系统：网页读取共享记录",
+    "status": "in_progress"
+  },
+  {
+    "id": "office-002",
+    "role": "测试员",
+    "title": "验证跨设备任务显示",
+    "status": "pending"
+  }
+]
