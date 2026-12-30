@@ -10,5 +10,11 @@
     "role": "测试员",
     "title": "验证跨设备任务显示",
     "status": "pending"
+  },
+  {
+    "id": "office-003",
+    "role": "研发工程师",
+    "title": "Alex 首位 AI 执行试点：验证任务接收、执行及结果回写（待接入 AI 引擎）",
+    "status": "pending"
   }
 ]
